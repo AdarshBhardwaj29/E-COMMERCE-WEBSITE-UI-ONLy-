@@ -1,0 +1,48 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ShopX | Modern E-Commerce</title>
+    <link rel="stylesheet" href="style.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="logo">ShopX</div>
+        <input type="text" placeholder="Search products..." onkeyup="searchProducts(this.value)">
+        <div class="cart-icon" onclick="toggleCart()">🛒 <span id="cartCount">0</span></div>
+    </header>
+
+    <main class="layout">
+        <aside class="sidebar">
+            <h3>Categories</h3>
+            <button onclick="filterCategory('all')">All</button>
+            <button onclick="filterCategory('fashion')">Fashion</button>
+            <button onclick="filterCategory('electronics')">Electronics</button>
+
+            <h3>Sort By</h3>
+            <button onclick="sortPrice('low')">Price: Low → High</button>
+            <button onclick="sortPrice('high')">Price: High → Low</button>
+        </aside>
+
+        <section class="products" id="products"></section>
+    </main>
+
+    <div class="cart" id="cart">
+        <h2>Your Cart</h2>
+        <div id="cartItems"></div>
+        <div class="cart-footer">
+            <p>Total: ₹<span id="total">0</span></p>
+            <button class="checkout">Checkout</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
